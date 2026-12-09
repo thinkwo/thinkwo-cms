@@ -16,6 +16,10 @@
 
 > 当前上架包为**明文版**（无需 ionCube Loader，可直接跑，模板可自由修改）。官网主题（thinkwo 等）与插件为独立包，需另行安装。
 
+## 后台预览
+
+![ThinkWo CMS 后台工作台](screenshots/dashboard.png)
+
 ## 案例站点
 
 > www.jxpmf.com ｜ Quality Custom Parts, Delivered with Precision — From Prototype to Production ｜ JX Manufacturing
